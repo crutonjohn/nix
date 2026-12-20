@@ -110,7 +110,7 @@
       };
       "romm" = {
         "path" = "/mnt/olympia/games/romm";
-        "valid users" = "crutonjohn";
+        "valid users" = "crutonjohn talos";
         "browseable" = "yes";
         "read only" = "no";
         "guest ok" = "no";
