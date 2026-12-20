@@ -108,6 +108,17 @@
         "force user" = "root";
         "force group" = "users";
       };
+      "romm" = {
+        "path" = "/mnt/olympia/games/romm";
+        "valid users" = "crutonjohn";
+        "browseable" = "yes";
+        "read only" = "no";
+        "guest ok" = "no";
+        "create mask" = "0644";
+        "directory mask" = "0755";
+        "force user" = "root";
+        "force group" = "users";
+      };
       "apollo" = {
         "path" = "/mnt/apollo";
         "valid users" = "crutonjohn";
